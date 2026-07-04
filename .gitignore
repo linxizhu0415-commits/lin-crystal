@@ -1,0 +1,13 @@
+.next
+node_modules
+.pnpm-store
+data
+public/uploads
+out
+.env
+.env.local
+.env.*.local
+*.log
+tsconfig.tsbuildinfo
+vercel
+.vercel
